@@ -1,6 +1,6 @@
 # Mobile Money Fraud Detection System with Isolation Forest and SVM
 
-Course: [COURSE CODE] | Student: [Iticha Shuma] / [GSR0093/19] | Instructor: [Girma Neshir(PhD)] | Submitted: 23 December 2026
+Course: DASC6012 | Student:Iticha Shuma ID GSR0093/19 Instructor: Girma Neshir(PhD Submitted: 23 December 2026
 
 A fraud-detection and risk-assessment prototype for mobile-money transactions, with an implementation plan for local financial institutions. Six models (Logistic Regression, Random Forest, Isolation Forest, One-Class SVM, RBF-SVM, Gaussian Naive Bayes) are combined into one stacked risk score with four action tiers (LOW, MEDIUM, HIGH, CRITICAL). A Beta-Binomial model gives Bayesian fraud-rate estimates with 95% credible intervals by transaction type.
 
