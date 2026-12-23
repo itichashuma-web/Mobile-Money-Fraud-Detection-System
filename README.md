@@ -28,7 +28,8 @@ Credit for the data belongs to the PaySim authors. The work in this repository (
 | File | Purpose |
 |---|---|
 | `fraud_detection_anaconda.ipynb` | Main runnable notebook (Anaconda / Jupyter) |
-| `mobile_dataset.csv` | Dataset (if too large for GitHub, see below) |
+| `mobile_dataset.csv` | [Dataset (if too large for GitHub, see below](https://drive.google.com/file/d/1oolcFr8wSae602rrVjrIudI92NfbIoh_/view?usp=sharing
+)) |
 | `report.pdf` | Final report |
 | `fraud_outputs/` | Charts, `model_comparison.csv` and the saved model |
 
